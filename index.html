@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MISUL COMPUTING</title>
+    <style>
+        :root {
+            --bg-color: #0a0a0a;
+            --text-primary: #f0f0f0;
+            --text-secondary: #a0a0a0;
+            --border-color: #2a2a2a;
+            --accent-color: #ffffff;
+            --mono-font: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+            --sans-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            font-family: var(--sans-font);
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        /* Border Grid System */
+        .border-container {
+            border-left: 1px solid var(--border-color);
+            border-right: 1px solid var(--border-color);
+            max-width: 1200px;
+            margin: 0 auto;
+            min-height: 100vh;
+            padding-bottom: 100px;
+        }
+
+        header {
+            padding: 80px 60px;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+
+        .logo-container h1 {
+            font-size: 4rem;
+            font-weight: 800;
+            letter-spacing: -0.04em;
+            text-transform: uppercase;
+            line-height: 0.9;
+        }
+
+        .logo-meta {
+            font-family: var(--mono-font);
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+            margin-top: 20px;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        .nav-meta {
+            font-family: var(--mono-font);
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+            text-align: right;
+        }
+
+        section {
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .intro {
+            padding: 100px 60px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+        }
+
+        .intro h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            line-height: 1.1;
+        }
+
+        .intro-text {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            max-width: 440px;
+        }
+
+        .research-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            min-height: 400px;
+        }
+
+        .research-item {
+            padding: 60px;
+            border-right: 1px solid var(--border-color);
+        }
+
+        .research-item:last-child {
+            border-right: none;
+        }
+
+        .label {
+            font-family: var(--mono-font);
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--text-secondary);
+            margin-bottom: 30px;
+            display: block;
+        }
+
+        .research-item h3 {
+            font-size: 1.75rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .research-item p {
+            color: var(--text-secondary);
+            font-size: 1rem;
+        }
+
+        .principles {
+            padding: 100px 60px;
+        }
+
+        .principles-header {
+            margin-bottom: 60px;
+        }
+
+        .principles-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+        }
+
+        .principle-card {
+            padding: 40px 0;
+        }
+
+        .principle-num {
+            font-family: var(--mono-font);
+            font-size: 0.75rem;
+            margin-bottom: 20px;
+            color: var(--accent-color);
+        }
+
+        .principle-card h4 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .principle-card p {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+
+        footer {
+            padding: 60px;
+            display: flex;
+            justify-content: space-between;
+            font-family: var(--mono-font);
+            font-size: 0.7rem;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        .scroll-indicator {
+            position: fixed;
+            right: 40px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-family: var(--mono-font);
+            font-size: 0.6rem;
+            writing-mode: vertical-rl;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: var(--text-secondary);
+            opacity: 0.5;
+        }
+
+        @media (max-width: 900px) {
+            .intro, .research-grid, .principles-grid {
+                grid-template-columns: 1fr;
+            }
+            .research-item {
+                border-right: none;
+                border-bottom: 1px solid var(--border-color);
+            }
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="scroll-indicator">Research in progress // 2026</div>
+
+    <div class="border-container">
+        <header>
+            <div class="logo-container">
+                <h1>Misul<br>Computing</h1>
+                <div class="logo-meta">Laboratory for Cortical Intelligence</div>
+            </div>
+            <div class="nav-meta">
+                [ INDEX ]<br>
+                [ PAPERS ]<br>
+                [ ARCHIVE ]
+            </div>
+        </header>
+
+        <section class="intro">
+            <div>
+                <span class="label">Manifesto</span>
+                <h2>Machine intelligence from brain principles.</h2>
+            </div>
+            <div class="intro-text">
+                We are studying the fundamental architecture of the cortex to build robust alternatives to massive transformer stacks. Our work focuses on efficiency, recurrence, and biological realism.
+            </div>
+        </section>
+
+        <section class="research-grid">
+            <div class="research-item">
+                <span class="label">Core Technology</span>
+                <h3>CRBR</h3>
+                <p>Compressed Rotational Bilinear Recurrence. A novel approach to sequential data processing that mirrors neural temporal dynamics without the overhead of attention mechanisms.</p>
+            </div>
+            <div class="research-item">
+                <span class="label">Research Goal</span>
+                <h3>Cortex Mapping</h3>
+                <p>Decoding the structural priors of the human brain to implement high-performance, low-power computational models for the next generation of AGI.</p>
+            </div>
+        </section>
+
+        <section class="principles">
+            <div class="principles-header">
+                <span class="label">Foundation</span>
+                <h2>3 Core Principles</h2>
+            </div>
+            <div class="principles-grid">
+                <div class="principle-card">
+                    <div class="principle-num">01</div>
+                    <h4>From First Principles</h4>
+                    <p>Building from the ground up, questioning every assumption in modern deep learning to find more elegant solutions.</p>
+                </div>
+                <div class="principle-card">
+                    <div class="principle-num">02</div>
+                    <h4>Grounded in the Brain</h4>
+                    <p>Using the biological cortex not as a metaphor, but as a blueprint for architecture and function.</p>
+                </div>
+                <div class="principle-card">
+                    <div class="principle-num">03</div>
+                    <h4>Independent</h4>
+                    <p>Free from the constraints of existing transformer-centric hardware and software paradigms.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div>Misul Computing // Sofia   Global</div>
+            <div>&copy; 2026 All Rights Reserved</div>
+        </footer>
+    </div>
+
+</body>
+</html>
